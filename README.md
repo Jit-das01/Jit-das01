@@ -30,6 +30,24 @@ I work across three tracks that rarely meet: **data science and AI**, **full-sta
 
 ## Featured projects
 
+<div align="center">
+<a href="https://github.com/Jit-das01/Campussync"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Jit-das01&repo=Campussync&theme=tokyonight&hide_border=true" alt="Campussync" /></a>
+<a href="https://github.com/Jit-das01/swasthyasetu"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Jit-das01&repo=swasthyasetu&theme=tokyonight&hide_border=true" alt="swasthyasetu" /></a>
+</div>
+
+<div align="center">
+<a href="https://github.com/Jit-das01/Deepguard"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Jit-das01&repo=Deepguard&theme=tokyonight&hide_border=true" alt="Deepguard" /></a>
+<a href="https://github.com/Jit-das01/codesense"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Jit-das01&repo=codesense&theme=tokyonight&hide_border=true" alt="codesense" /></a>
+</div>
+
+<div align="center">
+<a href="https://github.com/Jit-das01/career-intel-dashboard"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Jit-das01&repo=career-intel-dashboard&theme=tokyonight&hide_border=true" alt="career-intel-dashboard" /></a>
+<a href="https://github.com/Jit-das01/meep-site"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=Jit-das01&repo=meep-site&theme=tokyonight&hide_border=true" alt="meep-site" /></a>
+</div>
+
+<details>
+<summary><b>All projects, with stack and details</b></summary>
+
 | Project | What it does | Stack |
 |---|---|---|
 | [**CampusSync**](https://github.com/Jit-das01/Campussync) | Full-stack college event management system. Frontend on Vercel, API on Render. | React, Vite, Node, Express, PostgreSQL |
@@ -42,6 +60,8 @@ I work across three tracks that rarely meet: **data science and AI**, **full-sta
 | [**RaagFlow**](https://github.com/Jit-das01/raagflow) | Multilingual music streaming app. | PWA |
 | [**MEEP Ship Repair Site**](https://marine-engineering.vercel.app) | Live website for a Kolkata ship repair company. Click-to-edit content, local SEO, indexed on Google. | HTML, CSS, JavaScript, Vercel |
 | [**Autonomous Last-Yard Delivery Rover**](https://replit.com/@jitdas282005/Autonomous-Last-Yard-Delivery-Rover) | Robotics AI for last-yard delivery: semantic SLAM, terrain classification, LLM voice navigation. | ROS2, SegFormer, LLM |
+
+</details>
 
 More on my **[portfolio site](https://jitdas.vercel.app)**.
 
