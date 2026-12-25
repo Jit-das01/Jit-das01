@@ -1,193 +1,107 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Jit%20Das&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Builder%20%7C%20TA%20Head%20%7C%20Data%20Science%20Intern&descAlignY=58&descColor=a78bfa" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Jit%20Das&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=I%20build%20AI%20systems%20and%20the%20teams%20that%20build%20them&descAlignY=58&descColor=a78bfa" alt="Jit Das" />
+
+<a href="https://github.com/Jit-das01">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1800&color=A78BFA&center=true&vCenter=true&width=640&lines=AI%2FML+and+Data+Science;Full-stack+products+that+ship;Talent+acquisition+leader;BCA+student%2C+Kolkata" alt="Typing animation" />
+</a>
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-jitdas.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://jitdas.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jitdas01-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jitdas01)
+[![Email](https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jit.das282005@gmail.com)
 
 </div>
 
 ---
+
+## About me
+
+I work across three tracks that rarely meet: **data science and AI**, **full-stack engineering**, and **talent acquisition**. I'm a BCA student at Techno India University in Kolkata (batch 2023 to 2027), shipping real projects while holding professional roles.
+
+- 🔬 **Data Science Intern** at iMerit Technology: ML pipelines, EDA and AI annotation for enterprise clients
+- 👥 **Senior Recruiter and TA Head** at EpochFolio: led 16 junior TA executives at a 93% placement rate for clients like Deloitte, Wipro and US Foods
+- 🎯 **Campus Ambassador** at Acmegrade, chosen through a national selection
+- 🏅 **"Super HR of the Week"**, awarded by the CEO of EpochFolio
+- ⚽ **Football team captain**, Alpha Society, Techno India University
+
+---
+
+## Featured projects
+
+| Project | What it does | Stack |
+|---|---|---|
+| [**CampusSync**](https://github.com/Jit-das01/Campussync) | Full-stack college event management system. Frontend on Vercel, API on Render. | React, Vite, Node, Express, PostgreSQL |
+| [**SwasthyaSetu**](https://github.com/Jit-das01/swasthyasetu) | Voice-guided, multilingual health triage app for rural Sundarbans communities. Built for the SIH 2026 internal hackathon. | PWA, voice I/O |
+| [**DeepGuard**](https://github.com/Jit-das01/Deepguard) | Real-time deepfake detection from webcam blood-flow signals (rPPG). No training data needed. Verdict in under 2 seconds. | Python, MediaPipe, OpenCV |
+| [**CodeSense**](https://github.com/Jit-das01/codesense) | Fine-tuned CodeBERT command-line code reviewer, **94.8% accuracy**. | Python, CodeBERT, Transformers |
+| [**CareerIntel Dashboard**](https://github.com/Jit-das01/career-intel-dashboard) | Salary prediction with Gradient Boosting, **R² = 0.897**. | Python, scikit-learn |
+| [**ZOE 2.0**](https://github.com/Jit-das01/zoe-medical-ai-chatbot) | AI medical chatbot with voice input and output, installable as an app. | FastAPI, React, Gemini API, PWA |
+| [**SentimentScope**](https://github.com/Jit-das01/sentiment-analysis-dashboard) | Real-time sentiment dashboard that cross-checks two models (DistilBERT and TextBlob). | Python, Flask, React, Chart.js |
+| [**RaagFlow**](https://github.com/Jit-das01/raagflow) | Multilingual music streaming app. | PWA |
+| [**MEEP Ship Repair Site**](https://marine-engineering.vercel.app) | Live website for a Kolkata ship repair company. Click-to-edit content, local SEO, indexed on Google. | HTML, CSS, JavaScript, Vercel |
+| [**Autonomous Last-Yard Delivery Rover**](https://replit.com/@jitdas282005/Autonomous-Last-Yard-Delivery-Rover) | Robotics AI for last-yard delivery: semantic SLAM, terrain classification, LLM voice navigation. | ROS2, SegFormer, LLM |
+
+More on my **[portfolio site](https://jitdas.vercel.app)**.
+
+---
+
+## Tech stack
 
 <div align="center">
 
-### 🎓 BCA @ Techno India University &nbsp;|&nbsp; Kolkata, India &nbsp;|&nbsp; Expected 2027
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-jitdas01-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/jitdas01)
-[![GitHub](https://img.shields.io/badge/GitHub-Jit--das01-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jit-das01)
-[![Email](https://img.shields.io/badge/Email-jit.das282005@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jit.das282005@gmail.com)
+<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,pandas,numpy,opencv,fastapi,flask&perline=9" alt="AI and backend" /><br/>
+<img src="https://skillicons.dev/icons?i=react,vite,js,ts,nodejs,express,html,css,tailwind&perline=9" alt="Frontend" /><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,java,git,github,vercel,gcp,vscode,replit&perline=9" alt="Data and tools" />
 
 </div>
 
 ---
 
-## 👋 About Me
+## GitHub stats
 
-I'm a *dual-track professional* — building AI/ML systems by day and leading talent acquisition operations simultaneously. Currently a *BCA student* managing 4 active professional roles while shipping real projects.
+<div align="center">
 
-•⁠  ⁠🔬 *Data Science Intern* @ iMerit Technology — working on real-world AI annotation & ML pipelines for Fortune 500 clients
-•⁠  ⁠👥 *Senior Recruiter & TA Head* @ EpochFolio RPO — leading 16 Junior TA Executives, 93% placement rate, clients include Deloitte, Wipro, US Foods
-•⁠  ⁠🎯 *Campus Ambassador* @ Acmegrade — selected via national competitive process
-•⁠  ⁠🏆 *"Super HR of the Week"* — awarded by CEO Naitik Joshi for exceptional TA performance
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Jit-das01&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jit-das01&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
-	⁠"Building AI systems and the teams that build them."
+</div>
 
 ---
 
-## 💼 Professional Snapshot
-
-| Role | Company | Highlight |
-|------|---------|-----------|
-| 🏆 **Senior Recruiter & TA Head** | EpochFolio Private Limited | Led 16 J.TAs • 93% placement rate • Clients: Deloitte, Wipro, US Foods, Cognigent, SBI, HDFC|
-| 🔬 **Data Science Intern** | iMerit Technology | ML pipelines • EDA • AI annotation for Fortune 500 clients |
-| 🎯 **Campus Ambassador** | Acmegrade Pvt. Ltd. | Selected via national process • Lead gen & brand rep |
-| 💻 **Python & DS Virtual Intern** | Techno Billion AI | NumPy, Pandas, data visualization, statistical modelling |
-
-> 🏅 **"Super HR of the Week"** — awarded by CEO Naitik Joshi & Director Nitesh Sharma, EpochFolio
-
----
-
-## 🚀 Featured Projects
-
-### 🛡️ [DeepGuard — Real-Time Deepfake Detection](https://github.com/Jit-das01/Deepguard)
-	⁠*Python · MediaPipe · OpenCV · Computer Vision · rPPG*
-
-Live deepfake detection using *remote photoplethysmography (rPPG)* — measures blood flow variation through webcam. No dataset or pre-training required. Outputs AUTHENTIC / SUSPICIOUS verdict in *sub-2s latency*.
-
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Replit-667eea?style=flat-square&logo=replit)](https://famous-project-success--jitdas282005.replit.app)
-
----
-
-### 🤖 [ZOE 2.0 — AI Medical Chatbot](https://github.com/Jit-das01/zoe-medical-ai-chatbot)
-	⁠*Python · FastAPI · React · Google Gemini API · Web Speech API · PWA*
-
-AI-powered medical chatbot with *voice input/output*, ChatGPT-style UI, and Progressive Web App support. Fully hands-free and installable.
-
----
-
-### 📊 [SentimentScope — NLP Sentiment Dashboard](https://github.com/Jit-das01/sentiment-analysis-dashboard)
-	⁠*Python · BERT · DistilBERT · TextBlob · Flask · React · Chart.js*
-
-Real-time NLP dashboard using *dual AI model architecture* (DistilBERT + TextBlob) for cross-validated sentiment classification across 3 classes with confidence scoring.
-
----
-
-### 🤖 [Autonomous Last-Yard Delivery Rover](https://github.com/Jit-das01)
-	⁠*Python · ROS2 · Semantic SLAM · SegFormer · LLM*
-
-Full-stack robotics AI solving last-yard delivery — Semantic SLAM, pedestrian intent prediction, terrain classification via SegFormer, and LLM voice navigation.
-
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Replit-667eea?style=flat-square&logo=replit)](https://replit.com/@jitdas282005/Autonomous-Last-Yard-Delivery-Rover)
-
----
-
-### 📈 [Career Intel Dashboard](https://github.com/Jit-das01/career-intel-dashboard) &nbsp;|&nbsp; [GitHub Analytics Dashboard](https://github.com/Jit-das01/github-analytics-dashboard)
-
----
-
-## 🛠️ Tech Stack
-
-**🤖 AI / ML / Data Science**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-FF6F00?style=for-the-badge&logo=google&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logo=python&logoColor=white)
-
-**🌐 Web & Frameworks**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-**🤖 Robotics & Advanced AI**
-
-![ROS2](https://img.shields.io/badge/ROS2-22314E?style=for-the-badge&logo=ros&logoColor=white)
-![SLAM](https://img.shields.io/badge/Semantic%20SLAM-6D28D9?style=for-the-badge&logo=googleearth&logoColor=white)
-![LLM](https://img.shields.io/badge/LLM%20Engineering-FF6B35?style=for-the-badge&logo=openai&logoColor=white)
-
-**🛠️ Tools & Cloud**
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GCP](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Replit](https://img.shields.io/badge/Replit-667EEA?style=for-the-badge&logo=replit&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
-![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-8B5CF6?style=for-the-badge&logo=openai&logoColor=white)
-
-
-
----
-
-## 📜 Certifications & Badges
+## Certifications
 
 <div align="center">
 
 ![Google Analytics](https://img.shields.io/badge/Google%20Analytics%20Certified-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white)
 ![Generative AI](https://img.shields.io/badge/Generative%20AI%20Studio-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
 ![Digital Transformation](https://img.shields.io/badge/Digital%20Transformation%20GCP-34A853?style=for-the-badge&logo=googlecloud&logoColor=white)
+![Walmart Forage](https://img.shields.io/badge/Walmart%20Advanced%20SWE%20Simulation-0071CE?style=for-the-badge&logo=walmart&logoColor=white)
+![Deloitte Forage](https://img.shields.io/badge/Deloitte%20Data%20Analytics%20Simulation-86BC25?style=for-the-badge&logo=deloitte&logoColor=white)
+![JP Morgan](https://img.shields.io/badge/JPMorgan%20SWE%20Virtual%20Experience-003087?style=for-the-badge&logo=jpmorgan&logoColor=white)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering%20Copilot-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
-![ML Fundamentals](https://img.shields.io/badge/CS207%20Machine%20Learning-6D28D9?style=for-the-badge&logo=academia&logoColor=white)
-![Software Engineering](https://img.shields.io/badge/CS302%20Software%20Engineering-7C3AED?style=for-the-badge&logo=academia&logoColor=white)
-![Walmart Forage](https://img.shields.io/badge/Advanced%20SWE%20Simulation-0071CE?style=for-the-badge&logo=walmart&logoColor=white)
-![Deloitte Forage](https://img.shields.io/badge/Data%20Analytics%20Simulation-86BC25?style=for-the-badge&logo=deloitte&logoColor=white)
-![Agile](https://img.shields.io/badge/Agile%20Project%20Management-0096D6?style=for-the-badge&logo=hp&logoColor=white)
-![Data Science HP](https://img.shields.io/badge/Data%20Science%20%26%20Analytics-0096D6?style=for-the-badge&logo=hp&logoColor=white)
-![JP Morgan](https://img.shields.io/badge/SWE%20Virtual%20Experience-003087?style=for-the-badge&logo=jpmorgan&logoColor=white)
-![GFG](https://img.shields.io/badge/Geek%20Ignite%20Summit-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white)
 
 </div>
 
 ---
 
-## 🏅 Honors & Awards
+## Open to
 
 <div align="center">
 
-| 🏆 Award | 🏢 Organisation | 📅 Year |
-|---------|----------------|--------|
-| **Super HR of the Week** | EpochFolio Private Limited | March 2026 |
-| **Promoted: HR Intern → Senior Recruiter & TA Head** | EpochFolio Private Limited | 2026 |
-| **iMerit Contract Renewed** by CFO Tapishnu Chaudhuri | iMerit Technology | 2026 |
-| **Campus Ambassador** — Selected via national process | Acmegrade Pvt. Ltd. | 2026 |
-| **Football Team Captain** — Alpha Society | Techno India University | 2023–Present |
-
-</div>
-
----
-
-## 🎯 Currently Open To
-
-<div align="center">
-
-![AI/ML Engineer](https://img.shields.io/badge/🤖%20AI%2FML%20Engineer-Open-22c55e?style=for-the-badge)
-![Data Scientist](https://img.shields.io/badge/📊%20Data%20Scientist-Open-22c55e?style=for-the-badge)
-![Full Stack + AI](https://img.shields.io/badge/💻%20Full%20Stack%20+%20AI-Open-22c55e?style=for-the-badge)
-![Open Source](https://img.shields.io/badge/🤝%20Open%20Source%20Collabs-Open-22c55e?style=for-the-badge)
-![Internships](https://img.shields.io/badge/🎓%20Internships-Open-22c55e?style=for-the-badge)
-
-</div>
-
----
-
-<div align="center">
-
-### 📬 Let's Connect
-
-**[LinkedIn](https://linkedin.com/in/jitdas01) &nbsp;•&nbsp; [GitHub](https://github.com/Jit-das01) &nbsp;•&nbsp; jit.das282005@gmail.com &nbsp;•&nbsp; +91 74397 73127**
+![AI/ML Engineer](https://img.shields.io/badge/AI%2FML%20Engineer-Open-22c55e?style=for-the-badge)
+![Data Scientist](https://img.shields.io/badge/Data%20Scientist-Open-22c55e?style=for-the-badge)
+![Full Stack](https://img.shields.io/badge/Full%20Stack%20%2B%20AI-Open-22c55e?style=for-the-badge)
+![Internships](https://img.shields.io/badge/Internships-Open-22c55e?style=for-the-badge)
+![Open Source](https://img.shields.io/badge/Open%20Source-Open-22c55e?style=for-the-badge)
 
 <br/>
 
-*"Building AI systems and the teams that build them."*
+### Let's build something
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" />
+**[Portfolio](https://jitdas.vercel.app) • [LinkedIn](https://linkedin.com/in/jitdas01) • [Email](mailto:jit.das282005@gmail.com)**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" alt="" />
 
 </div>
